@@ -1,0 +1,6 @@
+# never commit lab data, secrets or local run folders
+*.log
+.env
+*.key
+*.pem
+hosts.conf
